@@ -1,0 +1,25 @@
+{
+  "id": "./",
+  "name": "HotelHub 8 \u2013 Deployment Edition",
+  "short_name": "HotelHub",
+  "description": "Independent encrypted hotel training prototype",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#650f2a",
+  "theme_color": "#650f2a",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
